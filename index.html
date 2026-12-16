@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bellefair&family=Chewy&family=Cinzel+Decorative:wght@400;700;900&family=Cinzel:wght@400..900&family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Cormorant+Upright:wght@300;400;500;600;700&family=IM+Fell+English:ital@0;1&family=Jim+Nightshade&family=Metamorphous&family=Playwrite+AU+SA+Guides&family=Shadows+Into+Light+Two&display=swap" rel="stylesheet">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+</head>
+<style>
+    *{
+        margin: 0;
+        padding: 0;
+        text-decoration: none;
+        list-style: none;
+        box-sizing: border-box;   
+    }  
+
+    body{
+        background-image: linear-gradient(180deg, #465d70 30%, #7d92a5 75%,  #c5cfd8 100%);        
+    }
+
+    #wrapper{
+        margin: 0 auto;
+        width: 80%;
+        min-height: 300vh;
+        background-image: linear-gradient(180deg, #c5cfd8 30%, #7d92a5 75%, #465d70 100%);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    header{
+        width: 80%;
+        height: 5vh;      
+        position: fixed;
+        background-color: #0F4C81;
+        top: 0;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 20px;
+        Z-index: 999; 
+
+        #logo{
+            width: 5%;
+            height: 95%;            
+            transform: translateX(-30px);
+               
+               img{
+                width: 100%;
+                height: 100%;
+                   }
+        }
+                   
+        nav{
+            width: 60%;
+            height: 99%;
+            display: flex;
+            justify-content: space-evenly;
+            align-items: center;
+            gap: 20px;
+            font-family: "Metamorphous", serif;
+            font-weight: 200;
+            font-style: normal;
+            font-size: 10px;
+          }
+
+    }
+    nav a{
+             color: white;
+    }
+
+    main{
+        width: 80%;
+        min-height: 250vh;  
+        margin: 50px 0 0 0;     
+        display: flex;        
+        justify-content: space-evenly;
+        align-items: center;
+        flex-direction: column;
+        gap: 50px;
+        
+    }   
+
+    .bloque{
+        width: 95%;
+        height: 40vh;       
+        outline: 2px solid #0F4C81;        
+        box-shadow: 4px 4px 5px #7d999c; 
+        background-color: #7d999c;                
+        display: flex;
+        justify-content: center;
+        align-items: center; 
+        position: sticky;
+        overflow: hidden;  
+                          
+        .texto{
+            flex: 0.8;
+            height: 100%; 
+            position: relative;
+        }
+        
+        .texto h1{    
+                margin: 10px 0px 5px 20px;
+                color: #3a1a0e;
+                font-family: "Metamorphous", serif;
+                font-weight: 600;
+                font-size: 30px;
+                font-style: normal;           
+                display: flex;
+                justify-content: flex-start;
+                align-items: center;
+               }
+
+        .texto p{
+                padding: 10px 10px 10px 25px;
+                color: #422014;
+                font-family: "Jim Nightshade", cursive;
+                font-weight: 200;
+                font-size: 22px;
+                display: flex;
+                justify-content:center; 
+                align-items: center; 
+               }  
+
+        #foto{
+            flex: 1.2;
+            height: 100%;             
+                img{
+                    width: 100%;
+                    height: 100%;
+                }
+                     
+        }     
+
+        #telon{
+            width: 65%;
+            height: 100%;        
+            background-image: url(../img/GetBilbao/telonLogo.png);
+            background-size: 100% 100%;
+            position: absolute;           
+            top: 0;         
+            left: 0;
+            transition: left 1.5s ease-in-out;
+            z-index: 1;
+        }
+
+    }
+        #piso1{             
+            top: 40px;
+            background-color: #f2e9d8;               
+            box-shadow: 6px 6px 8px #f2e9d8; 
+        }
+
+        #piso2{
+            top: 50px;
+            background-color: #c4b9b9;
+            box-shadow: 6px 6px 8px #c4b9b9; 
+        }
+
+        #piso3{
+            top: 60px;
+            background-color: #7d92a5;
+            box-shadow: 6px 6px 8px #7d92a5; 
+        }
+
+        #piso4{
+            top: 70px;
+            background-color: #e8ecef;
+            box-shadow: 6px 6px 8px #e8ecef;
+        }
+
+        #piso5{
+            top: 80px;
+            background-color: #b1b0b0; 
+            box-shadow: 6px 6px 8px #b1b0b0;  
+        }
+
+        #piso6{
+            top: 90px;
+            background-color: #ccb0a5;
+            box-shadow: 6px 6px 8px  #ccb0a5;
+        }
+
+        #piso7{
+            top: 100px;
+            background-color: #73898b;
+            box-shadow: 6px 6px 8px #73898b;
+        }
+
+        .bloque:hover{
+            #telon{
+                left: -78%;
+                   }
+        }      
+
+        .trailer{
+            flex: 1;
+            height: 100%; 
+            object-fit: fill;
+            overflow: hidden;
+            padding: 0;
+            margin: 0;            
+            }   
+        
+    article[id]{
+        scroll-margin-top: 40px;
+    }   
+    
+     .trailer2{
+            width: 70%;
+            height: 100%; 
+            object-fit: fill;
+            outline: 2px solid #1c3f5e;  
+            box-shadow: 4px 4px 6px #1c3f5e;      
+            padding: 0;
+            margin: 0;            
+            }   
+
+     #piso8{
+            background: linear-gradient(45deg, transparent 10%, #c5cfd8 20%, transparent 90%,#465d70 100%);
+            box-shadow: 6px 6px 8px #c5cfd8;
+            background-size: 300% 100%;
+            transition: background 2s;
+           }
+    #piso8:hover{
+           background-position: -300% 100%;
+    }
+
+    #botonFormulario{
+        width: 120px;
+        height: 30px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        outline: 2px solid #0F4C81;  
+        border-radius: 10%;
+        box-shadow: 4px 4px 60px #0F4C81;
+        font-size: 20px;
+        font-weight: bold;
+        -webkit-text-stroke: 1px #0F4C81;
+        color:#293742;
+        background-color: #c2d8e9 ;
+        paint-order: stroke;
+    }
+
+
+</style>
+<body>
+    <div id="wrapper">
+        <header>
+           <div id="logo"><img src="../img/GetBilbao/Logo160.png"></div>
+           <nav>
+               <a href="#01">¿Quienes somos?</a>
+               <a href="#02">Motivación</a>
+               <a href="#03">Turismo S.XXI</a>
+               <a href="#04">Tecnología</a>
+               <a href="#05">Experiencia única</a>
+               <a href="#06">Historía</a>
+               <a href="#07">Ruta Temática</a>               
+          </nav>
+        </header>
+
+        <main>
+            <section class="bloque" id="piso1">
+                <div id="telon"></div>  
+                <article class="texto">
+                    <h1>¿QUIENES SOMOS?</h1>
+                    <p>GET BILBAO (Guided Experiential Tour) es una oficina de rutas turísticas ubicada en un pequeño local del casco viejo. 
+                       Nuestro producto estrella es un tour guiado por la ciudad en el que el visitante lleva unas gafas de realidad virtual
+                       para descubrir la antigua villa de Bilbao a través de los siglos desde su fundación. Ofrecemos tours tanto a turistas 
+                       que quieren descubrir la ciudad de un modo diferente como a residentes que desean conocer su propio pasado.</p>
+                </article>
+                <article id="foto">
+                    <img src="../img/GetBilbao/FotoAntiguaM.png">
+                </article>
+            </section>
+            <section class="bloque" id="piso2">
+                 <div id="telon"></div>  
+                <article class="texto">
+                    <h1>MOTIVACIÓN</h1>
+                    <p>Queremos posicionarnos como referente de calidad en el ámbito turístico. Las oportunidades de negocio en Bilbao han crecido mucho
+                       gracias a la llegada de visitantes de todo el mundo. Sin embargo, el turismo gastronómico, cultural y de naturaleza ya está muy trabajado, 
+                       por lo que son necesarias ideas diferentes que atraigan al visitante. Bilbao cuenta con una historia fascinante desde su fundación que
+                       merece darse a conocer con ayuda de nuestras rutas temáticas virtuales.</p>
+                </article>
+                <article id="foto">
+                    <img src="../img/GetBilbao/panoramica.png">
+                </article>
+            </section> 
+            <section class="bloque" id="piso3">
+                 <div id="telon"></div>  
+                <article class="texto">
+                    <h1>TURISMO S.XXI</h1>
+                    <p>El turista de hoy en día cuando viaja a un lugar exige una experiencia más completa, 
+                       una vivencia sensorial que va más allá de ver monumentos y visitar lugares. GET BILBAO aplica las nuevas tecnologías en una ruta guiada innovadora, 
+                       un producto único y pionero en la zona. En el futuro, las nuevas tecnologías marcarán la comercialización de los productos turísticos y la configuración 
+                       de los mismmos,  por tanto reinventarlos de forma permanente será la clave para tener éxito.</p>
+                </article>
+                <article id="foto">
+                    <img src="../img/GetBilbao/praga.png">
+                </article>
+            </section>
+
+            <section class="bloque">
+                 <video class="trailer" autoplay muted loop>
+                    <source src="../img/GetBilbao/REALIDAD VIRTUAL vs REALIDAD AUMENTADA.mp4" type="video/mp4">
+                 </video>
+                  <article class="texto">
+                    <h1>DISPOSITIVOS</h1>
+                    <p>El dispositivo esta compuesto por unas gafas virtuales que permitirán al visitante adentrarse en el pasado y acercarse a la historia de la villa mediante reconstrucciones virtuales
+                       y tecnología de Realidad Aumentada. Las imágenes virtuales permiten al usuario estar presente en lugares llenos de vida, con personajes de la época.
+                       Gracias al sensor de movimiento se podráN contemplar panorámicas del pasado, compararlas con el presente mejorando así la experiencia sensorial.</p>                    
+                  </article>   
+            </section>
+
+            <section class="bloque" id="piso4">
+                 <div id="telon"></div>  
+                <article class="texto">
+                    <h1>TECNOLOGÍA</h1>
+                    <p>El dispositivo que utilizamos se compone de unas smartglasses y un touch pad. Mediante reconstrucciones virtuales y tecnología de realidad aumentada (AR), 
+                       permite al visitante adentrarse en el pasado y acercarse a la historia de la Villa a través de la ría de una manera cercana e inmersiva.
+                       Gracias al sensor de movimiento, el usuario puede contemplar panorámicas de otras épocas y compararlas con el presente. 
+                       Esto mejora la experiencia sensorial y hace que la visita sea diferente e innovadora.</p>
+                </article>
+                <article id="foto">
+                    <img src="../img/GetBilbao/fotoAbanico2.png">
+                </article>
+            </section>           
+
+            <section class="bloque" id="piso5"> 
+                <div id="telon"></div>  
+                <article class="texto">
+                    <h1>EXPERIENCIA ÚNICA</h1>
+                    <p>Ofrecemos la posibilidad de viajar en el tiempo. Las imágenes virtuales sitúan al usuario en lugares llenos de vida, con personajes de la época, 
+                       de modo que puede ver cómo era Bilbao en cada etapa de su historia. Responde a preguntas que surgen al visitar un lugar, como qué dirían las gentes de 
+                       la época al pasar por allí o cómo sería, y al deseo de verlo con los propios ojos. Es una propuesta pionera que aporta una vivencia sensorial e inmersiva, 
+                       tanto para turistas como para los bilbaínos.</p>
+                </article>
+                <article id="foto">
+                    <img src="../img/GetBilbao/puertoHistórico.png">
+                </article></section>
+           
+            <section class="bloque">
+                <video class="trailer" autoplay muted loop>
+                    <source src="../img/GetBilbao/Historia_de_la_ría_Bilbao_def94a6f.mp4" type="video/mp4">
+                </video> 
+                <article class="texto">
+                    <h1>LA RIA DE BILBAO</h1>
+                    <p>Esta ruta turística guiada dará a conocer la evolución de la ría de Bilbao en diferentes
+                       épocas del pasado. El protagonismo e influencia de la ría en el desarrollo histórico, urbano, social
+                       y económico de Bilbao y su entorno metropolitano es evidente, variando en cada época pero estando siempre presente.
+                       Contribuyendo durante seis siglos al desarrollo de la ciudad comercial relacionada con las principales ciudades europeas,
+                       como una auténtica puerta al mar.</p>                    
+                </article>                  
+            </section>
+
+            <section class="bloque" id="piso6">
+                <div id="telon"></div>  
+                <article class="texto">
+                    <h1>HISTORIA</h1>
+                    <p>Nuestra ruta temática permite conocer la historia y la evolución de la ría de Bilbao, protagonista del desarrollo histórico, 
+                       urbano, social y económico de la ciudad. Empieza con la fundación de la Villa en 1300 como puerto interior, por donde salía 
+                       la lana de Castilla hacia Flandes, una auténtica puerta al mar durante seis siglos. Continúa con la industrialización, 
+                       desde el s.XIX hasta los años 80, cuando fue clave la exportación de hierro a Inglaterra. Termina con la 
+                       regeneración urbana actual, saneamiento de la ría y el desarrollo de Abandoibarra.</p>
+                </article>
+                <article id="foto">
+                    <img src="../img/GetBilbao/muelleCarbon.png">
+                </article>
+            </section>
+
+            <section class="bloque" id="piso7">
+                <div id="telon"></div>  
+                <article class="texto">
+                    <h1>RUTA TEMÁTICA</h1>
+                    <p>GET BILBAO ofrece la posibilidad de viajar en el tiempo. Las imágenes virtuales sitúan al usuario en lugares llenos de vida, 
+                       con personajes de la época, de modo que puede ver cómo era Bilbao en cada etapa de su historia. Responde a preguntas que surgen
+                       al visitar un lugar, como qué dirían las gentes de la época al pasar por allí o cómo sería, y al deseo de verlo con los propios ojos.
+                       Es una propuesta pionera que aporta una vivencia sensorial e inmersiva, tanto para turistas como para los propios bilbaínos.</p>
+                </article>
+                <article id="foto">
+                    <img src="../img/GetBilbao/riaBilbao2.png">
+                </article>
+            </section>
+
+            <section class="bloque" id="piso8">
+                <video class="trailer2" autoplay muted loop>
+                    <source src="../img/GetBilbao/bilbao_evolucion_20s_guggenheim_nuevo.mp4" type="video/mp4">
+                </video> 
+            </section>
+            <div>
+                 <a href="https://forms.gle/T1K9UVgsjagWdbfN9" id="botonFormulario">Formulario</a>
+            </div>
+        </main> 
+    </div>
+    
+    
+</body>
+</html>
